@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: dheeraj-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.20.4
+      - key: PORT
+        value: 4000
+      - key: PUBLIC_IP_ADDRESS
+        value: 0.0.0.0
+      - key: MAPPED_IP
+        value: false
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: ROOT_USER_USERNAME
+        value: admin
+      - key: ROOT_USER_EMAIL
+        value: admin@dheeraj.com
+      - key: ROOT_USER_PASSWORD
+        value: admin123
+      - key: ROOT_USER_FIRST_NAME
+        value: Admin
+      - key: ROOT_USER_LAST_NAME
+        value: User
+      - key: MONGO_DATABASE
+        value: dheeraj
+      - key: MAILER_ENABLED
+        value: false
+      - key: SUPPORT_EMAIL_ADDRESS
+        value: support@dheeraj.com

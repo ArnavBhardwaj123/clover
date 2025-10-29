@@ -1,0 +1,51 @@
+.meeting-entry
+  width: 100%
+  height: 80px
+  border-bottom: 1px solid rgba(59, 130, 246, 0.1)
+  cursor: pointer
+  transition: all 0.2s ease
+  border-radius: 8px
+  margin: 2px 4px
+  .text
+    flex-grow: 1
+    display: flex
+    flex-direction: column
+    justify-content: center
+    .title
+      font-weight: bold
+      font-size: 13px
+      color: #1f2937
+    .title.highlight
+      color: #2563eb
+    .message
+      font-size: 11px
+      color: #6b7280
+    .message.highlight
+      font-weight: bold
+      color: #374151
+  .img-wrapper
+    overflow: hidden
+    width: 40px
+    height: 40px
+    border-radius: 20px
+    margin: 7px 12px
+    .img-content
+      display: flex
+      width: 40px
+      height: 40px
+      border-radius: 20px
+      justify-content: center
+      align-items: center
+      background: linear-gradient(135deg, #3b82f6, #60a5fa)
+      color: #ffffff
+      font-size: 18px
+      border: 2px solid #dbeafe
+    .img-content.active
+      background: linear-gradient(135deg, #10b981, #34d399)
+      color: #ffffff !important
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.4)
+
+.meeting-entry:hover
+  background: linear-gradient(90deg, #f8fafc, #eff6ff)
+  transform: translateX(2px)
+  border-left: 3px solid #3b82f6

@@ -1,0 +1,61 @@
+.admin-overlay
+  position: fixed
+  top: 0
+  right: 0
+  bottom: 0
+  left: 0
+  background: rgba(30, 64, 175, 0.8)
+  z-index: 2000
+  display: flex
+  justify-content: center
+  align-items: center
+  backdrop-filter: blur(4px)
+  .notice
+    color: #6b7280
+    font-size: 13px
+    padding-top: 14px
+  .box
+    width: 400px
+    max-height: 90vh
+    max-width: 90vw
+    background: #ffffff
+    display: flex
+    flex-direction: column
+    border-radius: 12px
+    box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3)
+    border: 1px solid rgba(59, 130, 246, 0.2)
+    .top-controls
+      padding: 14px 20px
+      display: flex
+      flex-direction: row
+      justify-content: space-between
+      align-items: center
+      background: linear-gradient(135deg, #2563eb, #3b82f6)
+      color: white
+      border-radius: 12px 12px 0 0
+      .title
+        font-weight: bold
+        color: white
+      .close
+        font-size: 24px
+        cursor: pointer
+        color: white
+        padding: 4px
+        border-radius: 4px
+        transition: all 0.2s ease
+      .close:hover
+        background: rgba(255, 255, 255, 0.2)
+  .data-editor
+    overflow-y: scroll
+    padding: 12px 20px
+    background: #ffffff
+    .padding
+      height: 12px
+  .admin-form-error
+    color: #ef4444
+    font-size: 13px
+    background: #fef2f2
+    padding: 8px 12px
+    border-radius: 6px
+    border: 1px solid #fecaca
+

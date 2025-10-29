@@ -1,0 +1,251 @@
+.notfound
+  font-size: 64px
+  font-weight: bold
+  text-align: center
+  color: #2563eb !important
+  
+.notfound-extended
+  font-size: 14px
+  text-align: center
+  color: #6b7280 !important
+  
+.messages-wrapper
+  display: block
+  max-width: 100%
+  max-height: 100%
+  height: calc(100vh - 120px) !important
+  overflow-y: scroll
+  overflow-x: hidden
+  background: #ffffff !important
+  padding: 16px !important
+  padding-bottom: 80px !important
+
+// WORKING MESSAGE INPUT - SIMPLE AND FUNCTIONAL
+.message-input
+  background: #ffffff !important
+  border: 1px solid #d1d5db !important
+  color: #374151 !important
+  border-radius: 6px !important
+  padding: 10px 12px !important
+  font-size: 14px !important
+  transition: border-color 0.2s ease !important
+  width: 100% !important
+  box-sizing: border-box !important
+  resize: none !important
+  outline: none !important
+
+.message-input:focus
+  border-color: #2563eb !important
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1) !important
+  background: #ffffff !important
+
+.message-input::placeholder
+  color: #9ca3af !important
+
+// Message bubbles - Professional & No Overlap
+.message-sent
+  background: linear-gradient(135deg, #2563eb, #3b82f6) !important
+  color: white !important
+  border-radius: 20px 20px 5px 20px !important
+  padding: 12px 16px !important
+  margin: 8px 0 8px auto !important
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.3) !important
+  max-width: 70% !important
+  display: block !important
+  word-wrap: break-word !important
+  position: relative !important
+  clear: both !important
+
+.message-received
+  background: #f8fafc !important
+  border: 1px solid #e2e8f0 !important
+  color: #374151 !important
+  border-radius: 20px 20px 20px 5px !important
+  padding: 12px 16px !important
+  margin: 8px auto 8px 0 !important
+  max-width: 70% !important
+  display: block !important
+  word-wrap: break-word !important
+  position: relative !important
+  clear: both !important
+
+// PROPERLY POSITIONED TEXT INPUT BAR
+.message-input-container
+  background: #ffffff !important
+  border-top: 1px solid #e5e7eb !important
+  padding: 12px 16px !important
+  display: flex !important
+  align-items: center !important
+  gap: 8px !important
+  position: fixed !important
+  bottom: 0 !important
+  left: 250px !important
+  right: 0 !important
+  z-index: 1000 !important
+  box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.1) !important
+
+// REDUCED ANIMATIONS - SIMPLE SEND BUTTON
+.send-button, .message-send-btn, button[type="submit"]
+  background: #2563eb !important
+  color: white !important
+  border: none !important
+  border-radius: 6px !important
+  width: 40px !important
+  height: 40px !important
+  min-width: 40px !important
+  min-height: 40px !important
+  display: flex !important
+  align-items: center !important
+  justify-content: center !important
+  cursor: pointer !important
+  transition: background-color 0.2s ease !important
+  box-shadow: none !important
+  flex-shrink: 0 !important
+
+.send-button:hover, .message-send-btn:hover, button[type="submit"]:hover
+  background: #1d4ed8 !important
+  transform: none !important
+  box-shadow: none !important
+
+// SIMPLE ATTACHMENT BUTTONS - NO EXCESSIVE ANIMATIONS
+.attachment-btn, .emoji-btn
+  background: #f3f4f6 !important
+  color: #6b7280 !important
+  border: none !important
+  border-radius: 6px !important
+  width: 36px !important
+  height: 36px !important
+  min-width: 36px !important
+  min-height: 36px !important
+  display: flex !important
+  align-items: center !important
+  justify-content: center !important
+  cursor: pointer !important
+  transition: background-color 0.2s ease !important
+  flex-shrink: 0 !important
+
+.attachment-btn:hover, .emoji-btn:hover
+  background: #e5e7eb !important
+  color: #374151 !important
+  transform: none !important
+
+// Message status indicators - Clear positioning
+.message-status
+  color: #9ca3af !important
+  font-size: 12px !important
+  margin-top: 4px !important
+  text-align: right !important
+
+.message-time
+  color: #6b7280 !important
+  font-size: 11px !important
+  margin-top: 4px !important
+  opacity: 0.8 !important
+
+// Typing indicator - No overlap
+.typing-indicator
+  color: #3b82f6 !important
+  font-style: italic !important
+  padding: 8px 16px !important
+  background: #eff6ff !important
+  border-radius: 12px !important
+  margin: 8px 0 !important
+  border: 1px solid rgba(59, 130, 246, 0.2) !important
+
+// Conversation header - Professional
+.conversation-header
+  background: linear-gradient(90deg, #ffffff, #f8fafc) !important
+  border-bottom: 2px solid rgba(59, 130, 246, 0.2) !important
+  padding: 16px 20px !important
+  color: #374151 !important
+  position: sticky !important
+  top: 0 !important
+  z-index: 20 !important
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.1) !important
+
+// User avatar in conversation
+.conversation-avatar
+  border: 2px solid #3b82f6 !important
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2) !important
+
+// Online status in conversation
+.conversation-status
+  width: 12px !important
+  height: 12px !important
+  border-radius: 50% !important
+  background: #10b981 !important
+  border: 2px solid #ffffff !important
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.4) !important
+
+// Message reactions - No overlap
+.message-reaction
+  background: #eff6ff !important
+  color: #2563eb !important
+  border: 1px solid #bfdbfe !important
+  border-radius: 15px !important
+  padding: 4px 8px !important
+  font-size: 12px !important
+  margin: 4px 2px !important
+  display: inline-block !important
+  cursor: pointer !important
+  transition: all 0.2s ease !important
+
+.message-reaction:hover
+  background: #dbeafe !important
+  transform: scale(1.05) !important
+
+// File upload area - Professional
+.file-upload-area
+  background: #f8fafc !important
+  border: 2px dashed rgba(59, 130, 246, 0.3) !important
+  border-radius: 12px !important
+  padding: 20px !important
+  text-align: center !important
+  color: #6b7280 !important
+  transition: all 0.3s ease !important
+
+.file-upload-area:hover
+  background: #eff6ff !important
+  border-color: #3b82f6 !important
+  color: #2563eb !important
+
+// Emoji picker - No overlap
+.emoji-picker
+  position: absolute !important
+  bottom: 60px !important
+  right: 20px !important
+  z-index: 1000 !important
+  box-shadow: 0 8px 32px rgba(59, 130, 246, 0.2) !important
+  border-radius: 12px !important
+  border: 1px solid rgba(59, 130, 246, 0.2) !important
+
+// Message list container - Proper spacing
+.message-list
+  padding: 20px !important
+  display: flex !important
+  flex-direction: column !important
+  gap: 8px !important
+  min-height: calc(100vh - 200px) !important
+
+// Scroll to bottom button
+.scroll-to-bottom
+  position: fixed !important
+  bottom: 80px !important
+  right: 30px !important
+  background: linear-gradient(135deg, #2563eb, #3b82f6) !important
+  color: white !important
+  border: none !important
+  border-radius: 50% !important
+  width: 50px !important
+  height: 50px !important
+  display: flex !important
+  align-items: center !important
+  justify-content: center !important
+  cursor: pointer !important
+  box-shadow: 0 4px 20px rgba(59, 130, 246, 0.3) !important
+  z-index: 100 !important
+  transition: all 0.3s ease !important
+
+.scroll-to-bottom:hover
+  transform: scale(1.1) !important
+  box-shadow: 0 6px 25px rgba(59, 130, 246, 0.4) !important

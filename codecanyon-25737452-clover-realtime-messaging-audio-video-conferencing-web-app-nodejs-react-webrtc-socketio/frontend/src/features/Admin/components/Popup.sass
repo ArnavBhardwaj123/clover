@@ -1,0 +1,117 @@
+.admin-overlay
+  position: fixed
+  top: 0
+  right: 0
+  bottom: 0
+  left: 0
+  background: rgba(30, 64, 175, 0.8) !important
+  z-index: 2000
+  display: flex
+  justify-content: center
+  align-items: center
+  backdrop-filter: blur(4px) !important
+  
+  .notice
+    color: #6b7280 !important
+    font-size: 13px
+    padding-top: 14px
+    background: #f8fafc !important
+    border-radius: 8px !important
+    padding: 12px !important
+    border: 1px solid rgba(59, 130, 246, 0.2) !important
+    
+  .box
+    width: 400px
+    max-height: 90vh
+    max-width: 90vw
+    background: #ffffff !important
+    display: flex
+    flex-direction: column
+    border-radius: 12px !important
+    box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3) !important
+    border: 1px solid rgba(59, 130, 246, 0.2) !important
+    overflow: hidden !important
+    
+    .top-controls
+      padding: 16px 20px !important
+      display: flex
+      flex-direction: row
+      justify-content: space-between
+      align-items: center
+      background: linear-gradient(135deg, #2563eb, #3b82f6) !important
+      color: white !important
+      
+      .title
+        font-weight: bold
+        color: white !important
+        font-size: 16px !important
+        
+      .close
+        font-size: 24px
+        cursor: pointer
+        color: white !important
+        padding: 4px 8px !important
+        border-radius: 6px !important
+        transition: all 0.2s ease !important
+        
+      .close:hover
+        background: rgba(255, 255, 255, 0.2) !important
+        transform: scale(1.1) !important
+        
+  .data-editor
+    overflow-y: scroll
+    padding: 20px !important
+    background: #ffffff !important
+    
+    .padding
+      height: 12px
+      
+    // Form styling within popup
+    .uk-input, .uk-textarea, .uk-select
+      background: #ffffff !important
+      border: 2px solid #e5e7eb !important
+      color: #374151 !important
+      border-radius: 8px !important
+      padding: 12px 16px !important
+      transition: all 0.2s ease !important
+      margin-bottom: 16px !important
+      
+    .uk-input:focus, .uk-textarea:focus, .uk-select:focus
+      border-color: #3b82f6 !important
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important
+      background: #fafbff !important
+      
+    .uk-button
+      border-radius: 8px !important
+      font-weight: 500 !important
+      padding: 10px 20px !important
+      transition: all 0.3s ease !important
+      
+    .uk-button-primary
+      background: linear-gradient(135deg, #2563eb, #3b82f6) !important
+      color: white !important
+      border: none !important
+      
+    .uk-button-primary:hover
+      background: linear-gradient(135deg, #1d4ed8, #2563eb) !important
+      transform: translateY(-1px) !important
+      
+    .uk-button-default
+      background: #f8fafc !important
+      color: #374151 !important
+      border: 1px solid #e5e7eb !important
+      
+    .uk-button-default:hover
+      background: #eff6ff !important
+      color: #2563eb !important
+      border-color: #3b82f6 !important
+      
+  .admin-form-error
+    color: #ef4444 !important
+    font-size: 13px
+    background: #fef2f2 !important
+    padding: 8px 12px !important
+    border-radius: 6px !important
+    border: 1px solid #fecaca !important
+    margin-bottom: 12px !important
+
